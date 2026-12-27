@@ -31,7 +31,7 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 **Objective:** A one-page health check of the network: revenue, energy sold, sessions, completion rate and customer rating.
 
-![Dashboard 1: Executive Overview]([screenshots/dashboard_1_executive_overview.png](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_1_executive_overview.png.png))
+![Dashboard 1: Executive Overview](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_1_executive_overview.png.png)
 
 **KPIs:** Total Revenue, Energy Delivered, Total Sessions, Completion Rate, Average Rating, Open Maintenance Tickets
 
@@ -39,7 +39,7 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 **Objective:** Show how revenue, energy and sessions change by month and weekday, and whether growth comes from volume or price.
 
-![Dashboard 2: Revenue & Demand Trends]([screenshots/dashboard_2_revenue_demand.png](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_2_revenue_demand.png.png))
+![Dashboard 2: Revenue & Demand Trends](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_2_revenue_demand.png.png)
 
 **KPIs:** Total Revenue, Average Revenue per Session, Revenue per kWh, Average Charging Duration
 
