@@ -89,7 +89,5 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 ## Author
 
-Pallavi Soni www.linkedin.com/in/pallavisoni685 · https://github.com/PallaviSoni685
-
-**Your Name**
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Pallavi Soni**
+[LinkedIn](www.linkedin.com/in/pallavisoni685) · [GitHub](https://github.com/PallaviSoni685)
