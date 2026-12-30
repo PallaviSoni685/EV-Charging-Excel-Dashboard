@@ -43,6 +43,14 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 **KPIs:** Total Revenue, Average Revenue per Session, Revenue per kWh, Average Charging Duration
 
+### 3. Peak Hours & Time-of-Day
+
+**Objective:** Find the busiest hours and days so the company can set peak tariffs, plan staff and keep chargers free at the right times.
+
+![Dashboard 2: Peak Hours & Time-of-Day](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_3_Peak_Hours_%26_Time-of-Day.png.png)
+
+**KPIs:** Total Sessions, Total Revenue, Avg Duration Min
+
 ## Key Insights
 
 - The network earned about **₹48.3 lakh** from **8,500 sessions**, delivering about **2.52 lakh kWh**, with a **91.1%** session completion rate.
@@ -58,7 +66,6 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 | No. | Dashboard |
 |---|---|
-| 3 | Peak Hours & Time-of-Day |
 | 4 | Station & City Performance |
 | 5 | Charger Type & Vehicle Mix |
 | 6 | Session Quality: Failures & Interruptions |
