@@ -47,9 +47,17 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 **Objective:** Find the busiest hours and days so the company can set peak tariffs, plan staff and keep chargers free at the right times.
 
-![Dashboard 2: Peak Hours & Time-of-Day](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_3_Peak_Hours_%26_Time-of-Day.png.png)
+![Dashboard 3: Peak Hours & Time-of-Day](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_3_Peak_Hours_%26_Time-of-Day.png.png)
 
 **KPIs:** Total Sessions, Total Revenue, Avg Duration Min
+
+### 4. Station & City Performance
+
+**Objective:** Rank cities and stations by revenue, energy and sessions per charger so managers can reward top sites, fix weak ones and decide where to add chargers.
+
+![Dashboard 4: Station & City Performance](https://github.com/PallaviSoni685/EV-Charging-Excel-Dashboard/blob/main/screenshots/dashboard_4_Station_%26_City_Performance.png)
+
+**KPIs:** Total Revenue, Total Chargers, Revenue per Charger, Sessions per Charger
 
 ## Key Insights
 
@@ -66,7 +74,6 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 
 | No. | Dashboard |
 |---|---|
-| 4 | Station & City Performance |
 | 5 | Charger Type & Vehicle Mix |
 | 6 | Session Quality: Failures & Interruptions |
 | 7 | Customer Experience & Loyalty |
@@ -83,6 +90,8 @@ An Excel dashboard project that analyses an EV charging network: revenue, energy
 └── screenshots/
     ├── dashboard_1_executive_overview.png
     └── dashboard_2_revenue_demand.png
+    └── dashboard_3_Peak_Hours_&_Time-of-Day.png
+    └── dashboard_4_Station_&_City_Performance.png
 ```
 
 ## How to Use
